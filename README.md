@@ -1,4 +1,4 @@
-Telecom Customer Churn Analysis 
+**Telecom Customer Churn Analysis**
 
 An Exploratory Data Analysis (EDA) project focused on understanding customer churn patterns in the telecommunications industry. The project analyzes customer demographics, subscribed services, contract types, payment methods, and account information to identify key factors influencing customer retention and churn.
 
